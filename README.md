@@ -6,6 +6,11 @@ Photos and categories are managed from a Google Sheet through an admin page.
 Live site: https://amaldo123.github.io/lanail/  
 Admin page: https://amaldo123.github.io/lanail/admin.html
 
+## QR code
+
+`qr/la-nail-studio-qr.png` (print) and `qr/la-nail-studio-qr.svg` (any size) open the live site.
+If the address ever changes, run `python scripts/make_qr.py <new address>`.
+
 ## Run it locally
 
 ```bash
