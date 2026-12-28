@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fde8f4">
+  <title>Admin | La Nail Studio</title>
+  <link rel="stylesheet" href="/src/admin.css">
+  <script type="module" src="/src/admin.js"></script>
+</head>
+<body>
+  <main class="adm">
+    <header class="adm-top">
+      <h1>La Nail Studio <small>admin</small></h1>
+      <div>
+        <a class="btn ghost small" href="./">View site</a>
+        <button class="btn ghost small" id="logout" type="button" hidden>Log out</button>
+      </div>
+    </header>
+
+    <p class="notice" id="notice" role="alert" hidden></p>
+
+    <section class="card" id="loginCard" hidden>
+      <h2>Sign in</h2>
+      <form id="login" class="single">
+        <label>Admin password<input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+    </section>
+
+    <div id="app" hidden>
+      <section class="card">
+        <h2>1. Where does it appear?</h2>
+        <div class="sections" id="sections" role="radiogroup" aria-label="Website section"></div>
+      </section>
+
+      <section class="card" id="formCard" hidden>
+        <h2>2. Fill in the details <small id="where"></small></h2>
+        <form id="add" novalidate>
+          <div class="fields" id="fields"></div>
+          <div class="actions">
+            <button class="btn" type="submit" id="addBtn">Add to website</button>
+            <span id="addStatus" role="status"></span>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Categories</h2>
+        <p class="help">Categories become the filter buttons on the website. Each one belongs to the sections you tick.</p>
+        <ul class="chips" id="catList"></ul>
+        <form id="catForm" class="cat-form" novalidate>
+          <label>English name<input name="name_en" maxlength="40" required></label>
+          <label>Amharic name<input name="name_am" maxlength="40" lang="am" required></label>
+          <fieldset id="catSections"><legend>Used in</legend></fieldset>
+          <button class="btn" type="submit">Add category</button>
+          <span id="catStatus" role="status"></span>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="row-head">
+          <h2>Added from the sheet <span id="count"></span></h2>
+          <div class="row-tools">
+            <select id="filterSection" aria-label="Show section"></select>
+            <button class="btn ghost small" id="refresh" type="button">Refresh</button>
+          </div>
+        </div>
+        <ul id="list" class="list"></ul>
+        <p class="help" id="empty" hidden>Nothing here yet.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

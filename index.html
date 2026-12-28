@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="am">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="La Nail Studio, Bole, Addis Ababa. ሥራዎቻችንን ይመልከቱ፣ ጥፍርዎን ይንደፉ፣ ቀጠሮ ይያዙ። 0988848218">
+  <meta name="theme-color" content="#fde8f4">
+  <title>La Nail Studio | Bole, Addis Ababa</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='11' y='1' width='10' height='13' rx='2' fill='%23b98a43'/%3E%3Cpath d='M7 16h18l-3 15H10z' fill='%23ff78bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip"></a>
+  <header class="nav">
+    <a class="brand" href="#top" data-i18n="brand"></a>
+    <nav>
+      <a href="#gallery" data-i18n="navGallery"></a>
+      <a href="#designs" data-i18n="navDesigns"></a>
+      <a href="#studio" data-i18n="navStudio"></a>
+      <a href="#services" data-i18n="navServices"></a>
+      <a href="#contact" data-i18n="navContact"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / ቋንቋ">
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="am" lang="am">አማ</button>
+    </div>
+    <a class="btn small" href="#contact" data-i18n="book"></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="bottle" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <h1><span class="l1" data-i18n="stress"></span> <span class="l2" data-i18n="nails"></span></h1>
+        <button class="switch" id="mood" type="button" role="switch" aria-checked="false" data-i18n-label="flip">
+          <span class="knob"></span>
+          <img class="switch-hand" src="/img/switch-hand.webp" width="292" height="246" alt="" draggable="false">
+          <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+        </button>
+        <p data-i18n="heroText"></p>
+        <a class="btn" href="#studio" data-i18n="design"></a>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <ul class="stat-row">
+        <li><strong data-count="followers">0</strong><span data-i18n="followers"></span></li>
+        <li><strong data-count="likes">0</strong><span data-i18n="likes"></span></li>
+        <li><strong data-count="videos">0</strong><span data-i18n="videos"></span></li>
+        <li><a class="btn tiktok" target="_blank" rel="noopener" data-i18n="follow"></a></li>
+      </ul>
+      <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="head">
+        <h2 data-i18n="galTitle"></h2>
+        <p data-i18n="galText"></p>
+      </div>
+      <div class="stage" id="stage" tabindex="0" role="group" data-i18n-label="navGallery"><div class="ring" id="ring"></div></div>
+      <div class="gal-bar">
+        <button class="round" id="prev" type="button" data-i18n-label="prev">←</button>
+        <p id="galName"></p>
+        <button class="round" id="next" type="button" data-i18n-label="next">→</button>
+      </div>
+    </section>
+
+    <section class="reels" id="reels">
+      <div class="head">
+        <h2 data-i18n="reelsTitle"></h2>
+        <p data-i18n="reelsText"></p>
+      </div>
+      <div class="reel-pin" id="reelPin"><div class="reel-track" id="reelTrack"></div></div>
+    </section>
+
+    <section class="designs" id="designs">
+      <div class="head">
+        <h2 data-i18n="designsTitle"></h2>
+        <p data-i18n="designsText"></p>
+      </div>
+      <div class="filters" id="filters" role="group"></div>
+      <div class="mosaic" id="mosaic"></div>
+    </section>
+
+    <section class="studio" id="studio">
+      <div class="preview">
+        <div class="tones" id="tones" role="group" data-i18n-label="tone"></div>
+        <div class="handwrap" id="handwrap">
+          <svg id="hand" viewBox="0 0 900 1137" role="group" data-i18n-label="stTitle"></svg>
+        </div>
+        <p id="summary" aria-live="polite"></p>
+      </div>
+      <div class="panel">
+        <h2 data-i18n="stTitle"></h2>
+        <p data-i18n="stText"></p>
+        <h3 data-i18n="picks"></h3>
+        <div class="picks" id="picks"></div>
+        <h3 data-i18n="mine"></h3>
+        <button class="chip" id="whole" type="button" data-i18n="whole"></button>
+        <div id="controls"></div>
+        <div class="actions">
+          <button class="btn" id="useDesign" type="button" data-i18n="useDesign"></button>
+          <button class="btn ghost" id="surprise" type="button" data-i18n="surprise"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="intro">
+        <h2 data-i18n="svTitle"></h2>
+        <p data-i18n="svText"></p>
+      </div>
+      <ul id="menu"></ul>
+    </section>
+
+    <section class="academy" id="academy">
+      <figure><img src="/img/work-01.webp" width="576" height="1024" loading="lazy" alt=""></figure>
+      <div>
+        <h2 data-i18n="acTitle"></h2>
+        <p class="lead" data-i18n="acText"></p>
+        <a class="btn" id="enrol" data-i18n="enrol"></a>
+      </div>
+    </section>
+
+    <section class="about">
+      <figure><img src="/img/candles.webp" width="960" height="1280" loading="lazy" alt=""></figure>
+      <div>
+        <h2 data-i18n="abTitle"></h2>
+        <p class="lead" data-i18n="abText"></p>
+        <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+        <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+        <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <svg class="drip" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path id="dripPath" d="M0,0H1440V20H0Z" fill="#fde8f4"/></svg>
+      <div class="contact-grid">
+        <div>
+          <h2 data-i18n="ctTitle"></h2>
+          <p class="lead" data-i18n="ctText"></p>
+          <div id="phones"></div>
+          <address><strong data-i18n="addressV"></strong><span data-i18n="addressMore"></span></address>
+          <div class="links">
+            <a class="btn ghost" id="mapLink" target="_blank" rel="noopener" data-i18n="directions"></a>
+            <a class="btn ghost tiktok" target="_blank" rel="noopener">TikTok</a>
+          </div>
+        </div>
+        <form id="request" novalidate>
+          <label class="wide"><span data-i18n="name"></span><input name="name" autocomplete="name" required aria-describedby="status"></label>
+          <label><span data-i18n="service"></span><select name="service"></select></label>
+          <label><span data-i18n="date"></span><input name="date" type="date"></label>
+          <label class="wide"><span data-i18n="note"></span><textarea name="note" rows="2"></textarea></label>
+          <div class="wide"><span data-i18n="yourDesign"></span><p id="chosen"></p></div>
+          <div class="actions wide">
+            <button class="btn" type="submit" data-i18n="send"></button>
+            <button class="btn ghost" id="copy" type="button" data-i18n="copy"></button>
+          </div>
+          <p class="wide" id="status" role="status"></p>
+        </form>
+      </div>
+      <footer><span data-i18n="brand"></span><span data-i18n="foot"></span></footer>
+    </section>
+  </main>
+
+  <dialog id="viewer" aria-labelledby="viewerName">
+    <div class="viewer-in">
+      <img id="viewerImg" alt="">
+      <div class="viewer-body">
+        <h2 id="viewerName"></h2>
+        <button class="btn" id="viewerTry" type="button" data-i18n="tryLook"></button>
+        <a class="btn ghost" id="viewerWatch" target="_blank" rel="noopener" data-i18n="watch" hidden></a>
+        <button class="btn ghost" id="viewerClose" type="button" data-i18n="close"></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

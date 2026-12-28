@@ -1,0 +1,17 @@
+node_modules
+dist
+.env.local
+.env*.local
+*.log
+.DS_Store
+# test output and scratch files
+tests/shots
+tests/*.png
+tests/*.jpg
+tests/*.log
+contact-sheet.png
+# raw source pictures and scratch scripts used to prepare the images
+assets/hands
+assets/source
+extract.py
+crop.py
